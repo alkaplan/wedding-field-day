@@ -1,0 +1,466 @@
+{
+  "eventStartTime": "10:00",
+  "eventEndTime": "14:00",
+  "unscheduledActivities": [
+    {
+      "id": "queue-soccer",
+      "activity": {
+        "id": "soccer",
+        "name": "Soccer",
+        "description": "The world's most popular sport! Play a casual match with friends and family.",
+        "rules": "Standard soccer rules apply. Keep it friendly!",
+        "category": "team",
+        "playerCount": { "min": 6, "max": 22 },
+        "equipment": ["Soccer ball", "Goals or cones"],
+        "activityLevel": "high",
+        "duration": "30-45 min",
+        "funFactor": 5,
+        "emoji": "⚽"
+      },
+      "playerCount": 15
+    }
+  ],
+  "fields": [
+    {
+      "id": "field-main-soccer",
+      "name": "Main/Soccer",
+      "color": "#ef4444",
+      "activities": [
+        {
+          "id": "sched-1",
+          "activity": {
+            "id": "egg-spoon-race",
+            "name": "Egg & Spoon Race",
+            "description": "Balance an egg on a spoon while racing to the finish. Steady hands win!",
+            "rules": "1. Place egg on spoon, hold spoon by handle only\n2. Race to finish line without dropping the egg",
+            "category": "classic",
+            "playerCount": { "min": 4, "max": 20 },
+            "equipment": ["Spoons", "Eggs (real or plastic)"],
+            "activityLevel": "low",
+            "duration": "10 min",
+            "funFactor": 4,
+            "emoji": "🥚"
+          },
+          "startTime": "10:00",
+          "durationMinutes": 10,
+          "playerCount": 12
+        },
+        {
+          "id": "sched-2",
+          "activity": {
+            "id": "three-legged-race",
+            "name": "Three-Legged Race",
+            "description": "Partners tie their adjacent legs together and race to the finish line.",
+            "rules": "1. Pair up with a partner\n2. Tie your adjacent legs together",
+            "category": "classic",
+            "playerCount": { "min": 4, "max": 30 },
+            "equipment": ["Bandanas or cloth strips", "Start/finish line markers"],
+            "activityLevel": "medium",
+            "duration": "10-15 min",
+            "funFactor": 4,
+            "emoji": "🦵"
+          },
+          "startTime": "10:15",
+          "durationMinutes": 10,
+          "playerCount": 17
+        },
+        {
+          "id": "sched-3",
+          "activity": {
+            "id": "sack-race",
+            "name": "Sack Race",
+            "description": "Hop your way to victory in a burlap sack!",
+            "rules": "1. Step into your sack and hold it at waist level\n2. Hop towards the finish line",
+            "category": "classic",
+            "playerCount": { "min": 4, "max": 20 },
+            "equipment": ["Burlap sacks or large pillowcases"],
+            "activityLevel": "medium",
+            "duration": "10 min",
+            "funFactor": 4,
+            "emoji": "🥔"
+          },
+          "startTime": "10:30",
+          "durationMinutes": 10,
+          "playerCount": 12
+        },
+        {
+          "id": "sched-4",
+          "activity": {
+            "id": "wedding-dress-relay",
+            "name": "Wedding Dress Relay",
+            "description": "Teams race to dress one member in wedding attire!",
+            "rules": "Each team member adds one item of wedding attire",
+            "category": "quirky",
+            "playerCount": { "min": 8, "max": 30 },
+            "equipment": ["Large cheap wedding dresses or white sheets/fabric"],
+            "activityLevel": "medium",
+            "duration": "15 min",
+            "funFactor": 5,
+            "emoji": "👰"
+          },
+          "startTime": "10:45",
+          "durationMinutes": 15,
+          "playerCount": 20
+        },
+        {
+          "id": "sched-5",
+          "activity": {
+            "id": "ultimate-frisbee",
+            "name": "Ultimate Frisbee",
+            "description": "A fast-paced team sport combining elements of soccer and football with a flying disc.",
+            "rules": "Pass the frisbee to teammates, score in end zone",
+            "category": "team",
+            "playerCount": { "min": 6, "max": 20 },
+            "equipment": ["Frisbee", "Cones for end zones"],
+            "activityLevel": "high",
+            "duration": "20-30 min",
+            "funFactor": 5,
+            "emoji": "🥏"
+          },
+          "startTime": "11:30",
+          "durationMinutes": 30,
+          "playerCount": 15
+        },
+        {
+          "id": "sched-6",
+          "activity": {
+            "id": "tug-of-war",
+            "name": "Tug of War",
+            "description": "The ultimate test of team strength!",
+            "rules": "Two teams pull on opposite ends of a rope",
+            "category": "classic",
+            "playerCount": { "min": 10, "max": 50 },
+            "equipment": ["Long rope", "Center marker/ribbon"],
+            "activityLevel": "high",
+            "duration": "10-15 min",
+            "funFactor": 5,
+            "emoji": "🪢"
+          },
+          "startTime": "12:15",
+          "durationMinutes": 10,
+          "playerCount": 30
+        }
+      ]
+    },
+    {
+      "id": "field-volleyball",
+      "name": "Volleyball",
+      "color": "#f97316",
+      "activities": [
+        {
+          "id": "sched-7",
+          "activity": {
+            "id": "capture-the-flag",
+            "name": "Capture the Flag",
+            "description": "A classic outdoor game where two teams try to capture the other team's flag.",
+            "rules": "Capture the enemy flag and bring it back to your territory",
+            "category": "classic",
+            "playerCount": { "min": 10, "max": 40 },
+            "equipment": ["2 flags or bandanas", "Cones for boundaries"],
+            "activityLevel": "high",
+            "duration": "20-30 min",
+            "funFactor": 5,
+            "emoji": "🚩"
+          },
+          "startTime": "11:00",
+          "durationMinutes": 30,
+          "playerCount": 40
+        },
+        {
+          "id": "sched-8",
+          "activity": {
+            "id": "volleyball",
+            "name": "Volleyball",
+            "description": "Bump, set, spike! A classic team sport perfect for the beach or backyard.",
+            "rules": "Standard volleyball rules, 6v6 or adjust for group size",
+            "category": "team",
+            "playerCount": { "min": 4, "max": 12 },
+            "equipment": ["Volleyball", "Net or rope"],
+            "activityLevel": "medium",
+            "duration": "20-30 min",
+            "funFactor": 4,
+            "emoji": "🏐"
+          },
+          "startTime": "11:30",
+          "durationMinutes": 30,
+          "playerCount": 8
+        }
+      ]
+    },
+    {
+      "id": "field-relaxed-lawn",
+      "name": "Relaxed lawn",
+      "color": "#eab308",
+      "activities": [
+        {
+          "id": "sched-9",
+          "activity": {
+            "id": "croquet",
+            "name": "Croquet",
+            "description": "A classic lawn game where players hit balls through wickets using a mallet.",
+            "rules": "Hit your ball through all wickets in order",
+            "category": "lawn",
+            "playerCount": { "min": 2, "max": 6 },
+            "equipment": ["Croquet set (mallets, balls, wickets)"],
+            "activityLevel": "low",
+            "duration": "30-45 min",
+            "funFactor": 3,
+            "emoji": "🏑"
+          },
+          "startTime": "10:15",
+          "durationMinutes": 30,
+          "playerCount": 4
+        },
+        {
+          "id": "sched-10",
+          "activity": {
+            "id": "simon-says",
+            "name": "Simon Says",
+            "description": "The classic game of following commands - but only when Simon says!",
+            "rules": "Only follow commands that start with 'Simon says'",
+            "category": "classic",
+            "playerCount": { "min": 5, "max": 30 },
+            "equipment": ["None needed"],
+            "activityLevel": "low",
+            "duration": "10-15 min",
+            "funFactor": 4,
+            "emoji": "🖐️"
+          },
+          "startTime": "10:45",
+          "durationMinutes": 10,
+          "playerCount": 23
+        },
+        {
+          "id": "sched-11",
+          "activity": {
+            "id": "kan-jam",
+            "name": "Kan Jam",
+            "description": "Frisbee meets trash can! Teams of two try to throw and deflect a disc into goals.",
+            "rules": "Throw or deflect the disc into the kan for points",
+            "category": "lawn",
+            "playerCount": { "min": 2, "max": 8 },
+            "equipment": ["2 Kan Jam cans", "1 frisbee"],
+            "activityLevel": "medium",
+            "duration": "15-20 min",
+            "funFactor": 5,
+            "emoji": "🥏"
+          },
+          "startTime": "11:00",
+          "durationMinutes": 15,
+          "playerCount": 6
+        },
+        {
+          "id": "sched-12",
+          "activity": {
+            "id": "limbo",
+            "name": "Limbo",
+            "description": "How low can you go? Bend backwards under the limbo bar without touching it!",
+            "rules": "Lean back (not forward) to go under the bar",
+            "category": "classic",
+            "playerCount": { "min": 4, "max": 20 },
+            "equipment": ["Limbo bar or stick", "Music"],
+            "activityLevel": "medium",
+            "duration": "15-20 min",
+            "funFactor": 5,
+            "emoji": "🎵"
+          },
+          "startTime": "11:15",
+          "durationMinutes": 15,
+          "playerCount": 17
+        },
+        {
+          "id": "sched-13",
+          "activity": {
+            "id": "horseshoes",
+            "name": "Horseshoes",
+            "description": "A classic American lawn game. Toss horseshoes at a stake and score points!",
+            "rules": "Toss horseshoes at the stake - ringers score 3 points, leaners 2, closest 1",
+            "category": "lawn",
+            "playerCount": { "min": 2, "max": 4 },
+            "equipment": ["4 horseshoes", "2 stakes"],
+            "activityLevel": "low",
+            "duration": "20-30 min",
+            "funFactor": 3,
+            "emoji": "🔩"
+          },
+          "startTime": "11:30",
+          "durationMinutes": 20,
+          "playerCount": 3
+        }
+      ]
+    },
+    {
+      "id": "field-woods",
+      "name": "Woods",
+      "color": "#22c55e",
+      "activities": [
+        {
+          "id": "sched-14",
+          "activity": {
+            "id": "couple-trivia",
+            "name": "Couple Trivia",
+            "description": "Test how well guests know the happy couple with fun trivia questions!",
+            "rules": "Answer questions about the couple, most correct wins",
+            "category": "quirky",
+            "playerCount": { "min": 10, "max": 100 },
+            "equipment": ["Question cards", "Paper and pens", "Prizes"],
+            "activityLevel": "low",
+            "duration": "15-20 min",
+            "funFactor": 4,
+            "emoji": "❓"
+          },
+          "startTime": "10:30",
+          "durationMinutes": 20,
+          "playerCount": 55
+        },
+        {
+          "id": "sched-15",
+          "activity": {
+            "id": "scavenger-hunt",
+            "name": "Nature Walk",
+            "description": "A guided walk through nature, enjoying the scenery and wildlife.",
+            "rules": "Follow the guide, enjoy the views",
+            "category": "classic",
+            "playerCount": { "min": 2, "max": 20 },
+            "equipment": ["None needed"],
+            "activityLevel": "low",
+            "duration": "45-60 min",
+            "funFactor": 3,
+            "emoji": "🌲"
+          },
+          "startTime": "11:00",
+          "durationMinutes": 60,
+          "playerCount": 5
+        }
+      ]
+    },
+    {
+      "id": "field-waterfront",
+      "name": "Waterfront",
+      "color": "#3b82f6",
+      "activities": [
+        {
+          "id": "sched-16",
+          "activity": {
+            "id": "swimming-relay",
+            "name": "Swimming Relay",
+            "description": "Teams race swimming laps in relay fashion!",
+            "rules": "Each team member swims one lap before tagging the next",
+            "category": "water",
+            "playerCount": { "min": 8, "max": 32 },
+            "equipment": ["Swimming area", "Lane markers (optional)", "Life jackets"],
+            "activityLevel": "high",
+            "duration": "15-20 min",
+            "funFactor": 5,
+            "emoji": "🏊"
+          },
+          "startTime": "11:00",
+          "durationMinutes": 15,
+          "playerCount": 20
+        },
+        {
+          "id": "sched-17",
+          "activity": {
+            "id": "pool-noodle-jousting",
+            "name": "Pool Noodle Jousting",
+            "description": "Joust with pool noodles while on floats or paddleboards!",
+            "rules": "Knock your opponent off their float using pool noodles",
+            "category": "water",
+            "playerCount": { "min": 2, "max": 10 },
+            "equipment": ["Pool noodles", "Floats or paddleboards"],
+            "activityLevel": "high",
+            "duration": "15-20 min",
+            "funFactor": 5,
+            "emoji": "🤺"
+          },
+          "startTime": "11:45",
+          "durationMinutes": 15,
+          "playerCount": 9
+        },
+        {
+          "id": "sched-18",
+          "activity": {
+            "id": "canoe-race",
+            "name": "Canoe Race",
+            "description": "Teams race canoes across the lake!",
+            "rules": "First team to reach the finish line wins",
+            "category": "water",
+            "playerCount": { "min": 4, "max": 20 },
+            "equipment": ["Canoes", "Paddles", "Life jackets", "Buoys for course"],
+            "activityLevel": "high",
+            "duration": "20-30 min",
+            "funFactor": 5,
+            "emoji": "🛶"
+          },
+          "startTime": "12:00",
+          "durationMinutes": 20,
+          "playerCount": 12
+        }
+      ]
+    },
+    {
+      "id": "field-tennis",
+      "name": "Tennis",
+      "color": "#ec4899",
+      "activities": [
+        {
+          "id": "sched-19",
+          "activity": {
+            "id": "pickleball",
+            "name": "Pickleball",
+            "description": "A fun paddle sport combining elements of tennis, badminton, and ping-pong!",
+            "rules": "Standard pickleball rules - serve underhand, let the ball bounce",
+            "category": "team",
+            "playerCount": { "min": 2, "max": 4 },
+            "equipment": ["Pickleball paddles", "Pickleballs", "Net"],
+            "activityLevel": "medium",
+            "duration": "20-30 min",
+            "funFactor": 5,
+            "emoji": "🏓"
+          },
+          "startTime": "10:45",
+          "durationMinutes": 20,
+          "playerCount": 3
+        },
+        {
+          "id": "sched-20",
+          "activity": {
+            "id": "balloon-stomp",
+            "name": "Balloon Stomp",
+            "description": "Tie a balloon to your ankle and try to pop everyone else's while protecting your own!",
+            "rules": "Pop other balloons by stomping, last balloon standing wins",
+            "category": "classic",
+            "playerCount": { "min": 6, "max": 30 },
+            "equipment": ["Balloons", "String"],
+            "activityLevel": "high",
+            "duration": "10-15 min",
+            "funFactor": 5,
+            "emoji": "🎈"
+          },
+          "startTime": "11:30",
+          "durationMinutes": 10,
+          "playerCount": 18
+        },
+        {
+          "id": "sched-21",
+          "activity": {
+            "id": "dodgeball",
+            "name": "Dodgeball",
+            "description": "The classic gym class game! Dodge, duck, dip, dive, and dodge!",
+            "rules": "Throw balls at opponents, catch to get players back",
+            "category": "team",
+            "playerCount": { "min": 10, "max": 30 },
+            "equipment": ["Soft dodgeballs (6-8)", "Center line marker"],
+            "activityLevel": "high",
+            "duration": "15-20 min",
+            "funFactor": 5,
+            "emoji": "🔴"
+          },
+          "startTime": "11:45",
+          "durationMinutes": 20,
+          "playerCount": 20
+        }
+      ]
+    }
+  ]
+}
